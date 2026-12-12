@@ -51,7 +51,6 @@ Free tier: 10 requests/day. Pro lifetime access: $7.99 single server or $14.99 a
 
 Gumroad: https://amygraphics.gumroad.com/l/mcp-pro
 
-Solana USDC:
 
 ```text
 8sDLX3okSV974wdjdeKhN9uWLZDr45DeGCJ28zgTLEdJ
